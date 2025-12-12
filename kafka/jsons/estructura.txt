@@ -1,0 +1,21 @@
+TOPIC: ocupacion-mesas
+  - numero_mesa
+  - ocupada       (true, false)
+  - timestamp
+
+TOPIC: pedidos-online
+  - id_pedido
+  - id_usuario
+  - metodo_entrega    (recoger, domicilio)
+  - items
+  - total
+  - estado            (creado, en_preparacion, entregado)
+  - timestamp
+
+TOPIC: pedidos-sala
+  - id_pedido
+  - numero_mesa
+  - items
+  - total
+  - estado            (creado, en_preparacion, entregado)
+  - timestamp

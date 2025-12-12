@@ -1,0 +1,5 @@
+{
+  "numero_mesa": "integer",
+  "ocupada": "boolean",
+  "timestamp": "string (ISO 8601)"
+}

@@ -1,0 +1,20 @@
+========================================
+        Credenciales y puertos
+========================================
+
+--- Apache NiFi 2.6 ---
+URL: https://localhost:8443
+Usuario: admin
+Contraseña: admin123456789
+Puerto: 8443 (HTTPS)
+
+--- MinIO ---
+Consola web: http://localhost:9001
+S3 API: http://localhost:9000
+Usuario: minioadmin
+Contraseña: minioadmin123
+
+--- Kafka ---
+Broker: localhost:9092
+Autenticación: ninguna (sin usuario/contraseña)
+Puerto: 9092

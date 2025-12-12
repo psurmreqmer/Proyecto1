@@ -1,0 +1,8 @@
+{
+  "id_pedido": "string",
+  "numero_mesa": "integer",
+  "items": ["string"],
+  "total": "number",
+  "estado": "string (creado | en_preparacion | entregado)",
+  "timestamp": "string (ISO 8601)"
+}

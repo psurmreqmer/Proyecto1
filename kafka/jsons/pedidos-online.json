@@ -1,0 +1,9 @@
+{
+  "id_pedido": "string",
+  "id_usuario": "string",
+  "metodo_entrega": "string (recoger | domicilio)",
+  "items": ["string"],
+  "total": "number",
+  "estado": "string (creado | en_preparacion | entregado)",
+  "timestamp": "string (ISO 8601)"
+}
